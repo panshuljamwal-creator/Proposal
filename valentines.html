@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Agrimaa</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ff758c, #ff7eb3);
+      transition: background 1s ease;
+    }
+
+    .box {
+      background: rgba(255,255,255,0.95);
+      padding: 25px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+      max-width: 360px;
+      width: 92%;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      color: #ff4b6e;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 17px;
+      color: #444;
+      margin-bottom: 20px;
+    }
+
+    button {
+      background: #ff4b6e;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 18px;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ff2f5b;
+    }
+
+    .roses {
+      font-size: 40px;
+      margin: 10px 0;
+    }
+
+    #page2 {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Music (plays after click) -->
+  <audio id="bgMusic" loop>
+    <source src="song.m4a" type="audio/mp4">
+  </audio>
+
+  <!-- PAGE 1 -->
+  <div class="box" id="page1">
+    <img src="image.jpg" alt="Beautiful Agrimaa">
+    <h1>Hey Miss Beautiful Agrimaa</h1>
+    <p>Please click the button below to proceed</p>
+    <button onclick="goNext()">Click Here 💖</button>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="box" id="page2">
+    <div class="roses">🌹🌹🌹</div>
+    <h1>Will you be my Valentine?</h1>
+    <p>You already have my heart 💘</p>
+    <div class="roses">🌹🌹🌹</div>
+  </div>
+
+  <script>
+    function goNext() {
+      document.getElementById("page1").style.display = "none";
+      document.getElementById("page2").style.display = "block";
+      document.body.style.background =
+        "linear-gradient(to right, #ff9a9e, #fad0c4)";
+      document.getElementById("bgMusic").play();
+    }
+  </script>
+
+</body>
+</html>
